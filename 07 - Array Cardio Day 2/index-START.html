@@ -40,10 +40,20 @@
     // console.log(ageLimit)
 
     //2
-    let ageLimit = people.some((dob) => (new Date().getFullYear() - dob.year) >= 19 )
-    console.log(ageLimit)
+    // let ageLimit = people.some((dob) => (new Date().getFullYear() - dob.year) >= 19 )
+    // console.log(ageLimit)
 
     // Array.prototype.every() // is everyone 19 or older?
+    let ageLimit = people.every((dob) =>  {
+
+
+      let currentYear = new Date().getFullYear();
+      let age = currentYear - dob.year;
+
+      return age >= 19
+
+    })
+    console.log(ageLimit)
 
 
     // Array.prototype.find()
