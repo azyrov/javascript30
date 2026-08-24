@@ -28,7 +28,23 @@
     // Some and Every Checks
     // Array.prototype.some() // is at least one person 19 or older?
 
-    let ageLimit = people.some((year) =>  {
+    // let ageLimit = people.some((year) =>  {
+
+    //   let currentYear = 2026;
+    //   let age = currentYear - year;
+
+    //   return age >= 19
+    // })
+
+    // console.log(ageLimit)
+
+    // Array.prototype.every() // is everyone 19 or older?
+
+    // Array.prototype.find()
+    // Find is like filter, but instead returns just the one you are looking for
+    // find the comment with the ID of 823423
+
+      let ageLimit = people.every((year) =>  {
 
       let currentYear = 2026;
       let age = currentYear - year;
@@ -36,13 +52,7 @@
       return age >= 19
     })
 
-    console.log(age)
-
-    // Array.prototype.every() // is everyone 19 or older?
-
-    // Array.prototype.find()
-    // Find is like filter, but instead returns just the one you are looking for
-    // find the comment with the ID of 823423
+    console.log(ageLimit)
 
     // Array.prototype.findIndex()
     // Find the comment with this ID
