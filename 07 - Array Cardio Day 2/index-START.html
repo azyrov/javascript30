@@ -28,18 +28,23 @@
     // Some and Every Checks
     // Array.prototype.some() // is at least one person 19 or older?
 
-    let ageLimit = people.some((dob) =>  {
+    // let ageLimit = people.some((dob) =>  {
+  
 
-      let currentYear = new Date().getFullYear();
-      let age = currentYear - dob.year;
+    //   let currentYear = new Date().getFullYear();
+    //   let age = currentYear - dob.year;
 
-      return age >= 19
+    //   return age >= 19
 
-    })
+    // })
+    // console.log(ageLimit)
 
+    //2
+    let ageLimit = people.some((dob) => (new Date().getFullYear() - dob.year) >= 19 )
     console.log(ageLimit)
 
     // Array.prototype.every() // is everyone 19 or older?
+
 
     // Array.prototype.find()
     // Find is like filter, but instead returns just the one you are looking for
